@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+# editor
+*.swp
+.idea/
+.vscode/
+# render scratch
+assets/.render.html

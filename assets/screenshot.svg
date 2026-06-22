@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="t d">
+  <title id="t">kitty-agent-status in action</title>
+  <desc id="d">A kitty terminal window whose tab bar is colored by each agent's state: tab 1 claude is blue (working), tab 2 codex is amber with a bell (needs you), tab 3 gemini is the default idle color.</desc>
+  <defs>
+    <style>
+      .mono { font-family: "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .ui   { font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1400" height="760" fill="#0d1117"/>
+
+  <!-- window -->
+  <rect x="40" y="36" width="1320" height="688" rx="14" fill="#0b0f16" stroke="#222c3a" stroke-width="2"/>
+  <!-- title bar -->
+  <rect x="40" y="36" width="1320" height="48" rx="14" fill="#11161f"/>
+  <rect x="40" y="64" width="1320" height="20" fill="#11161f"/>
+  <circle cx="72" cy="60" r="7" fill="#ff5f57"/>
+  <circle cx="96" cy="60" r="7" fill="#febc2e"/>
+  <circle cx="120" cy="60" r="7" fill="#28c840"/>
+  <text x="700" y="66" text-anchor="middle" class="ui" font-size="18" fill="#7d8896">kitty — agents</text>
+
+  <!-- terminal content (the active claude tab) -->
+  <g class="mono" font-size="22">
+    <text x="74" y="138" fill="#7fb5e6">~/acme-api</text><text x="190" y="138" fill="#72c585"> on </text><text x="246" y="138" fill="#e6c14b">main</text>
+    <text x="74" y="180" fill="#9fb0c2">❯ </text><text x="100" y="180" fill="#e6edf3">claude</text>
+    <text x="74" y="238" fill="#e6826f">✻</text><text x="104" y="238" fill="#cbd5e1"> Refactoring the auth middleware… </text><text x="540" y="238" fill="#5b6675">(14s · esc to interrupt)</text>
+    <text x="74" y="300" fill="#3a4656">────────────────────────────────────────────────────</text>
+    <text x="74" y="352" fill="#6b7689" class="ui">while claude works, its tab is blue. you glance up: tab 2 is</text>
+    <text x="74" y="384" fill="#6b7689" class="ui">amber — codex finished its turn and wants you. tab 3 is idle.</text>
+  </g>
+
+  <!-- tab bar at the bottom -->
+  <rect x="42" y="652" width="1316" height="70" fill="#0b0f16"/>
+  <rect x="42" y="652" width="1316" height="2" fill="#222c3a"/>
+  <g class="mono" font-size="22" font-weight="700">
+    <!-- claude: working (blue, active) -->
+    <rect x="64" y="666" width="372" height="44" rx="10" fill="#1f6feb"/>
+    <circle cx="94" cy="688" r="8" fill="#cfe3ff"/>
+    <text x="116" y="696" fill="#ffffff">1: claude</text>
+    <!-- codex: needs you (amber) -->
+    <rect x="452" y="666" width="372" height="44" rx="10" fill="#d29922"/>
+    <circle cx="482" cy="688" r="8" fill="#3a2a06"/>
+    <text x="504" y="696" fill="#1a1205">2: codex 🔔</text>
+    <!-- gemini: idle -->
+    <rect x="840" y="666" width="372" height="44" rx="10" fill="#141a23" stroke="#26303f" stroke-width="2"/>
+    <circle cx="870" cy="688" r="8" fill="#6b7689"/>
+    <text x="892" y="696" fill="#8b97a7">3: gemini</text>
+  </g>
+</svg>
