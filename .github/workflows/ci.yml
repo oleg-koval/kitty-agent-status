@@ -1,0 +1,20 @@
+name: CI
+
+"on":
+  push:
+    paths-ignore: ['**.md', 'assets/**']
+  pull_request:
+    paths-ignore: ['**.md', 'assets/**']
+
+jobs:
+  shellcheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: ShellCheck
+        run: shellcheck agent-status.sh codex-notify.sh install.sh
+      - name: Syntax check (bash + zsh)
+        run: |
+          sudo apt-get update && sudo apt-get install -y zsh
+          bash -n shell/integration.sh
+          zsh  -n shell/integration.sh

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">kitty-agent-status — your kitty tabs show what each agent is doing</title>
+  <desc id="d">Tab colors reflect coding-agent state in the kitty terminal: blue while working, amber when an agent needs you.</desc>
+  <defs>
+    <style>
+      .mono { font-family: "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .ui   { font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="630" fill="#0d1117"/>
+  <rect x="1" y="1" width="1198" height="628" fill="none" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- logo mark: three mini tabs -->
+  <g>
+    <rect x="96" y="86" width="92" height="20" rx="6" fill="#21262d"/>
+    <rect x="96" y="112" width="92" height="20" rx="6" fill="#d29922"/>
+    <rect x="96" y="138" width="92" height="20" rx="6" fill="#1f6feb"/>
+  </g>
+
+  <!-- wordmark + tagline -->
+  <text x="216" y="150" class="ui" font-size="72" font-weight="800" fill="#f3f4f6">kitty-agent-status</text>
+  <text x="98" y="232" class="ui" font-size="34" font-weight="600" fill="#cbd5e1">Your kitty tabs show what each coding agent is doing.</text>
+  <text x="98" y="280" class="ui" font-size="26" fill="#8b97a7">Blue while working, amber when it needs you. Claude Code, Codex, Gemini, and more.</text>
+
+  <!-- mock kitty tab bar -->
+  <rect x="98" y="330" width="1004" height="120" rx="16" fill="#0b0f16" stroke="#1f2937" stroke-width="2"/>
+  <g class="mono" font-size="26" font-weight="700">
+    <!-- working (blue) -->
+    <rect x="128" y="360" width="300" height="60" rx="12" fill="#1f6feb"/>
+    <circle cx="158" cy="390" r="9" fill="#cfe3ff"/>
+    <text x="180" y="399" fill="#ffffff">1: claude</text>
+    <!-- needs you (amber) -->
+    <rect x="444" y="360" width="300" height="60" rx="12" fill="#d29922"/>
+    <circle cx="474" cy="390" r="9" fill="#3a2a06"/>
+    <text x="496" y="399" fill="#1a1205">2: codex 🔔</text>
+    <!-- idle -->
+    <rect x="760" y="360" width="300" height="60" rx="12" fill="#161b22" stroke="#26303f" stroke-width="2"/>
+    <circle cx="790" cy="390" r="9" fill="#6b7689"/>
+    <text x="812" y="399" fill="#8b97a7">3: gemini</text>
+  </g>
+
+  <!-- feature chips -->
+  <g class="ui" font-size="24" font-weight="600">
+    <g>
+      <rect x="98" y="496" width="250" height="56" rx="28" fill="#141b26" stroke="#26303f" stroke-width="2"/>
+      <text x="130" y="532" fill="#9fb0c2">per-tab status</text>
+    </g>
+    <g>
+      <rect x="368" y="496" width="214" height="56" rx="28" fill="#141b26" stroke="#26303f" stroke-width="2"/>
+      <text x="400" y="532" fill="#9fb0c2">hooks + shell</text>
+    </g>
+    <g>
+      <rect x="602" y="496" width="196" height="56" rx="28" fill="#141b26" stroke="#26303f" stroke-width="2"/>
+      <text x="634" y="532" fill="#9fb0c2">zero deps</text>
+    </g>
+    <g>
+      <rect x="818" y="496" width="240" height="56" rx="28" fill="#141b26" stroke="#26303f" stroke-width="2"/>
+      <text x="850" y="532" fill="#9fb0c2">one curl install</text>
+    </g>
+  </g>
+
+  <text x="98" y="600" class="mono" font-size="22" fill="#5b6675">github.com/oleg-koval/kitty-agent-status</text>
+  <text x="1102" y="600" class="mono" font-size="22" fill="#5b6675" text-anchor="end">shell + kitty · MIT</text>
+</svg>
